@@ -1,4 +1,4 @@
-# 💫 Hi 👋, I'm HIMANSHU KUMAR GUPTA
+#Hi 👋, I'm HIMANSHU KUMAR GUPTA
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/himanshu-kumar-gupta-86583427a) 
 
